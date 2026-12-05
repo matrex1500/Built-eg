@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Built Office</title>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #f5f7fa;
+      font-family: Arial, sans-serif;
+      color: #243247;
+    }
+    .container {
+      text-align: center;
+      padding: 30px;
+    }
+    h2 { color: #153c68; }
+    a { color: #1769aa; }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>BUILT OFFICE</h2>
+    <p>Connecting to your office...</p>
+    <p>If you are not redirected,
+      <a id="manual-link" href="#">click here</a>.
+    </p>
+  </div>
+
+  <script>
+    const destination =
+      "https://matrex1500.github.io/Built/?cfg=eyJBUFBfSUQiOiJCdWlsdC1PZmZpY2UtMzAwIiwiU1VQQUJBU0VfVVJMIjoiaHR0cHM6Ly93cXN5dXN4eWpjbmpwaGV6dWJ0ei5zdXBhYmFzZS5jbyIsIlNVUEFCQVNFX0tFWSI6InNiX3B1Ymxpc2hhYmxlX2pyUUdHMzNXa2NfRGdDN2tHQlg1eGdfdUFIa19VTVkiLCJUVVJOX0FQSV9VUkwiOiJodHRwczovL2J1aWx0Lm1ldGVyZWQubGl2ZS9hcGkvdjEvdHVybi9jcmVkZW50aWFscz9hcGlLZXk9MjdmYTVhODVlN2RiOTQ0ZGE1MGM4NzE5Yjk4MjM1MjYzNDVkIiwiRFJJVkVfVVJMIjoiaHR0cHM6Ly9zY3JpcHQuZ29vZ2xlLmNvbS9tYWNyb3Mvcy9BS2Z5Y2J6cV9TVWIxcFhfdHdBWGw2alBsbDdKY2txUTlWVHRkMDJKSmtyMGN2aEVKY2otQjFVTnZDQVNScU01amR1NV9OaFVGUS9leGVjIiwiRU1QTE9ZRUVTIjpbIk1vaGFtZWQgTmFzc2VyIiwiS2FyaW0gQWxoYWZ5IiwiRmF0aHkgQWhtZWQiLCJMYW1pYWEgWWFzc2VuIiwiTW9zdGFmYSBNb2hhYiIsIkFobWVkIFFhZGRvcmEiLCJNb2hhbWVkIFR3YXAiLCJNb2hhbWVkIEFsYmFuYSJdfQ";
+
+    document.getElementById("manual-link").href = destination;
+
+    window.location.replace(destination);
+  </script>
+
+</body>
+</html>
